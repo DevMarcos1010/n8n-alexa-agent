@@ -1,0 +1,18 @@
+{
+  "name": "alexa-agent-skill",
+  "version": "1.0.0",
+  "description": "Alexa skill integrated with n8n AI agent",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "DevMarcos1010",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "ask-sdk-core": "^2.12.1",
+    "ask-sdk-model": "^1.30.0",
+    "aws-sdk": "^2.1482.0",
+    "axios": "^1.7.3"
+  }
+}
