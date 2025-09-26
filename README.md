@@ -104,4 +104,5 @@ ngrok http 5678
 
 ## 📜 Licença  
 
-Este projeto está sob a licença **Apache 2.0** – veja o arquivo [LICENSE](LICENSE) para mais detalhes.  
+Este projeto está sob a licença **MIT**.
+Os arquivos da skill da Alexa estão sob a licença **Apache 2.0** – veja o arquivo [LICENSE](LICENSE) para mais detalhes.  
