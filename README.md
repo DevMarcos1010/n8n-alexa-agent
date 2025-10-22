@@ -79,7 +79,7 @@ ngrok http 5678
     - Escreva o nome da nossa Intent `AgentIntent`.
     - Dentro da intent 'AgentIntent', na seção **Intent Slots**, crie o slot `pergunta` e selecione `AMAZON.SearchQuery`.
 - Aponte o endpoint HTTPS para a URL do **ngrok** no `alexa-index.js`.
-    - Adicione no `LaunchRequestHandler`.
+    - Adicione-o no `LaunchRequestHandler`.
     - E no `AgentIntentHandler`, também.
 
 ---
@@ -96,7 +96,8 @@ ngrok http 5678
 
 ## 🚀 Próximos Passos  
 
-- [ ] Criar suporte a múltiplos modelos (Mistral, Ollama, OpenAI).  
+- [ ] Realocar o workflow para a nuvem.
+- [ ] Encurtar o caminho entre o workflow e a alexa, sem o ngrok.
 - [ ] Melhorar memória de contexto no workflow.  
 - [ ] Adicionar integrações com APIs domésticas (IoT, segurança, etc).  
 
